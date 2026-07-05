@@ -2,5 +2,4 @@
 以下のコマンドを実行してください。
 ```
 docker-compose build
-docker-compose up
-```
+docker-compose up　

@@ -1,2 +1,0 @@
-<h1>TopPages#help</h1>
-<p>Find me in app/views/top_pages/help.html.erb</p>
